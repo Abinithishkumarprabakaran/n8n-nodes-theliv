@@ -1,0 +1,59 @@
+{
+	"name": "n8n-nodes-theliv",
+	"version": "0.1.0",
+	"description": "n8n nodes for Theliv: read AWS spend, cost-spike alerts and waste findings, and trigger workflows on new ones",
+	"license": "MIT",
+	"homepage": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-theliv#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"theliv",
+		"aws",
+		"finops",
+		"cloud-cost"
+	],
+	"author": {
+		"name": "Abinithish Kumar Prabakaran",
+		"email": "118879118+Abinithishkumarprabakaran@users.noreply.github.com",
+		"url": "https://nithishkumar.dev"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Abinithishkumarprabakaran/n8n-nodes-theliv.git"
+	},
+	"bugs": {
+		"url": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-theliv/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ThelivApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Theliv/Theliv.node.js",
+			"dist/nodes/Theliv/ThelivTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
