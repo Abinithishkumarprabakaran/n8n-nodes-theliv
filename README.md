@@ -76,6 +76,10 @@ Theliv is an AWS cost-monitoring product built by Abinithish Kumar Prabakaran. I
 
 ## Version history
 
+### 0.1.1
+
+Release pipeline moved to npm trusted publishing with staged releases; smaller package. No node changes.
+
 ### 0.1.0
 
 First release: Theliv node (Account, Alert, Cost, Finding) and Theliv Trigger (New Alert, New Finding).
